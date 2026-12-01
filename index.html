@@ -92,6 +92,15 @@ blockquote cite span{display:block}
 .strip img{display:block;width:100%;height:clamp(220px,32vw,380px);object-fit:cover;border-radius:var(--r)}
 .strip figcaption{margin-top:8px;font-size:15px;color:var(--mut)}
 @media(max-width:520px){.strip.s3{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.strip.s3 figure:last-child{grid-column:1/-1}.strip img{height:200px}}
+.proof{margin:14px 0 0;font-size:16px;color:var(--mut)}
+.proof .stars{color:var(--peach);letter-spacing:1px}
+.proof a{color:var(--ink)}
+.faq{display:grid;gap:10px;max-width:760px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px 22px}
+.faq summary{cursor:pointer;font:800 18px/1.4 'Heebo',sans-serif;color:var(--head)}
+.faq details p{margin:10px 0 0;color:var(--mut)}
+.buybar{display:none}
+@media(max-width:860px){.buybar{display:flex;position:fixed;inset:auto 0 0 0;z-index:50;align-items:center;justify-content:space-between;gap:12px;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(26,8,33,.96);border-top:1px solid var(--line);backdrop-filter:blur(8px);transform:translateY(110%);transition:transform .25s}.buybar.on{transform:none}.buybar b{display:block;font:800 16px 'Heebo',sans-serif;color:var(--head)}.buybar small{color:var(--peach);font-size:13px}.buybar .btn{min-height:44px}footer{padding-bottom:96px}}
 :focus-visible{outline:3px solid var(--peach);outline-offset:3px}
 @media(max-width:860px){.hero .grid,.about{grid-template-columns:minmax(0,1fr)}.cover{order:-1}.cover img{width:min(240px,60vw)}.for,.quotes,.buy{grid-template-columns:minmax(0,1fr)}.parts{grid-template-columns:repeat(2,minmax(0,1fr))}.vids{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}}
 @media(max-width:520px){.parts{grid-template-columns:minmax(0,1fr)}.vids{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
@@ -106,8 +115,9 @@ blockquote cite span{display:block}
         <div class="badges"><span>80,000 עותקים כבר נמכרו</span><span>זוכה פרס ״ספר הזהב״</span><span>זוכה פרס ״ספר פלטינה״</span></div>
         <h1>חושבים טוב</h1>
         <p class="sub">להעז לחיות את החיים המתאימים לך</p>
-        <p class="lead">מדריך מעשי להתבוננות ולשינוי, שנכתב על בסיס מאות מחקרים בפסיכולוגיה, מדעי המוח, חינוך, יזמות וכלכלה, ועל ליווי של מאות תהליכי שינוי. בשביל מי שמרגיש שהחיים שלו קורים ״על אוטומט״, ורוצה לעצב אותם בעצמו.</p>
-        <div class="cta"><a class="btn" href="#buy">לרכישת הספר</a><a class="btn o" href="https://www.judithkatz.me/_files/ugd/102468_77df2e8327804fe3a040a785b53e4fcb.pdf" target="_blank" rel="noopener">לקריאת הפרק הראשון</a></div>
+        <p class="lead">מרגישים שהחיים קורים ״על אוטומט״? הספר הזה עוזר לעצור, לגלות מה באמת חשוב לכם, ולעשות את הצעדים הראשונים לחיים שמתאימים לכם, עם כלים מעשיים מהפסיכולוגיה החיובית.</p>
+        <div class="cta"><a class="btn" href="https://www.keter-books.co.il/%D7%97%D7%95%D7%A9%D7%91%D7%99%D7%9D-%D7%98%D7%95%D7%91" target="_blank" rel="noopener">להזמנת הספר המודפס</a><a class="btn o" href="https://www.e-vrit.co.il/Product/18718/%D7%97%D7%95%D7%A9%D7%91%D7%99%D7%9D_%D7%98%D7%95%D7%91" target="_blank" rel="noopener">לספר הדיגיטלי</a></div>
+        <p class="proof"><span class="stars">★★★★★</span> 4.7 בדירוג הקוראים באתר ״עברית״ · <a href="https://www.judithkatz.me/_files/ugd/102468_77df2e8327804fe3a040a785b53e4fcb.pdf" target="_blank" rel="noopener">לקריאת הפרק הראשון בחינם</a></p>
       </div>
       <div class="cover"><img src="https://static.wixstatic.com/media/102468_732bd56a00eb486e94da2631adee551a~mv2.jpg/v1/fill/w_640,h_960,al_c,q_85/book.jpg" alt="כריכת הספר חושבים טוב מאת יהודית כץ" width="320" height="480"></div>
     </div>
@@ -183,6 +193,13 @@ blockquote cite span{display:block}
   </section>
 
   <section>
+    <div class="org">
+      <div><h2>לארגונים: הספר במתנה לעובדים</h2><p>רוצים כמויות גדולות לארגון, לכנס או לאירוע? יש הנחה לרכישה מרוכזת, ואפשר לשלב עם הרצאה של יהודית.</p></div>
+      <div class="cta"><a class="btn" href="https://wa.me/972505260526?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A2%D7%9C%20%D7%A8%D7%9B%D7%99%D7%A9%D7%AA%20%D7%94%D7%A1%D7%A4%D7%A8%20%D7%97%D7%95%D7%A9%D7%91%D7%99%D7%9D%20%D7%98%D7%95%D7%91%20%D7%91%D7%9B%D7%9E%D7%95%D7%AA%20%D7%9C%D7%90%D7%A8%D7%92%D7%95%D7%9F" target="_blank" rel="noopener">לדבר איתנו בוואטסאפ</a><a class="btn o" href="mailto:office@judithkatz.me?subject=%D7%A8%D7%9B%D7%99%D7%A9%D7%AA%20%D7%94%D7%A1%D7%A4%D7%A8%20%D7%97%D7%95%D7%A9%D7%91%D7%99%D7%9D%20%D7%98%D7%95%D7%91%20%D7%9C%D7%90%D7%A8%D7%92%D7%95%D7%9F">office@judithkatz.me</a></div>
+    </div>
+  </section>
+
+  <section>
     <p class="k">מאחורי הקלעים</p>
     <h2>מהעותקים הראשונים ועד שבוע הספר</h2>
     <div class="vids">
@@ -194,7 +211,7 @@ blockquote cite span{display:block}
 
   <section>
     <p class="k">מה כתבו הקוראים</p>
-    <div class="score"><b>4.7</b><span>מתוך 5, לפי 81 דירוגים וביקורות באתר ״עברית״</span></div>
+    <div class="score"><b>4.7</b><span>מתוך 5, בדירוג הקוראים באתר ״עברית״</span></div>
     <div class="reviews">
       <div class="rv"><div class="stars">★★★★★</div><p>ספר מצוין, סוחף, מלמד, מעניק כלים לחיים וכתוב בצורה הגיונית ומעשית. הספר הראשון שקניתי בדיגיטל ואחר כך קניתי מודפס.</p><small>יסמין</small></div>
       <div class="rv"><div class="stars">★★★★★</div><p>גישה מעשית לשאלה הגדולה של חיינו. קנו, קראו וחזרו אל הספר בעת הצורך. יהיו בטוחים, הצורך יעלה, ייעלם ויחזור.</p><small>אופיר</small></div>
@@ -219,17 +236,25 @@ blockquote cite span{display:block}
   </section>
 
   <section style="border-bottom:0">
-    <div class="org">
-      <div><h2>לארגונים: הספר במתנה לעובדים</h2><p>רוצים כמויות גדולות לארגון, לכנס או לאירוע? יש הנחה לרכישה מרוכזת, ואפשר לשלב עם הרצאה של יהודית.</p></div>
-      <div class="cta"><a class="btn" href="https://wa.me/972505260526?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A2%D7%9C%20%D7%A8%D7%9B%D7%99%D7%A9%D7%AA%20%D7%94%D7%A1%D7%A4%D7%A8%20%D7%97%D7%95%D7%A9%D7%91%D7%99%D7%9D%20%D7%98%D7%95%D7%91%20%D7%91%D7%9B%D7%9E%D7%95%D7%AA%20%D7%9C%D7%90%D7%A8%D7%92%D7%95%D7%9F" target="_blank" rel="noopener">לדבר איתנו בוואטסאפ</a><a class="btn o" href="mailto:office@judithkatz.me?subject=%D7%A8%D7%9B%D7%99%D7%A9%D7%AA%20%D7%94%D7%A1%D7%A4%D7%A8%20%D7%97%D7%95%D7%A9%D7%91%D7%99%D7%9D%20%D7%98%D7%95%D7%91%20%D7%9C%D7%90%D7%A8%D7%92%D7%95%D7%9F">office@judithkatz.me</a></div>
+    <p class="k">שאלות נפוצות</p>
+    <h2>לפני שמזמינים</h2>
+    <div class="faq">
+      <details><summary>צריך רקע בפסיכולוגיה כדי ליהנות מהספר?</summary><p>לא. הספר כתוב בשפה פשוטה, עם סיפורים, תרגילים וסיכומי ביניים, ומתאים לכל מי שרוצה לעשות שינוי בחיים.</p></details>
+      <details><summary>קוראים אותו ברצף?</summary><p>אפשר לקרוא אותו מההתחלה כמסע בשישה חלקים, ואפשר לחזור לפרקים מסוימים לפי מה שעובר עליכם באותה תקופה.</p></details>
+      <details><summary>יש גרסה דיגיטלית או קולית?</summary><p>יש גרסה דיגיטלית באתר ״עברית״, לקריאה בטלפון, בטאבלט או במחשב. גרסה קולית אין כרגע.</p></details>
+      <details><summary>אפשר לקבל עותק עם הקדשה אישית?</summary><p>כן, בהרצאות של יהודית אפשר לקנות את הספר עם הקדשה אישית.</p></details>
+      <details><summary>איך מזמינים כמות גדולה לארגון או לאירוע?</summary><p>שולחים לנו הודעה בוואטסאפ או מייל ל־office@judithkatz.me, ונחזור אליכם עם הצעה. יש הנחה לרכישה מרוכזת, ואפשר לשלב עם הרצאה.</p></details>
     </div>
   </section>
 </main>
 
 <footer><a href="https://www.judithkatz.me/">judithkatz.me</a> · חושבים טוב · יהודית כץ</footer>
+<div class="buybar" id="buybar"><span><b>חושבים טוב</b><small>★ 4.7 באתר ״עברית״</small></span><a class="btn" href="https://www.keter-books.co.il/%D7%97%D7%95%D7%A9%D7%91%D7%99%D7%9D-%D7%98%D7%95%D7%91" target="_blank" rel="noopener">להזמנה</a></div>
 <script>
 /* play the clips only while they are on screen */
 if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){v.preload='auto';v.play().catch(()=>{})}else v.pause()}),{threshold:.3});document.querySelectorAll('.vids video').forEach(v=>{v.removeAttribute('autoplay');io.observe(v)})}
+/* mobile buy bar: show after the hero, hide over the buy section */
+(function(){const bar=document.getElementById('buybar'),hero=document.querySelector('.hero'),buy=document.getElementById('buy');let pastHero=false,atBuy=false;const upd=()=>bar.classList.toggle('on',pastHero&&!atBuy);if('IntersectionObserver' in window){new IntersectionObserver(e=>{pastHero=!e[0].isIntersecting;upd()}).observe(hero);new IntersectionObserver(e=>{atBuy=e[0].isIntersecting;upd()}).observe(buy)}})();
 </script>
 </body>
 </html>
