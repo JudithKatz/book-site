@@ -47,15 +47,15 @@ h2{font-size:clamp(28px,3.6vw,42px);line-height:1.15;font-weight:900;margin-bott
 .for b{display:block;font:800 20px/1.35 'Heebo',sans-serif;color:var(--head);margin-bottom:6px}
 .for p{margin:0;color:var(--mut);font-size:17px}
 .parts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;counter-reset:p}
-.parts div{position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px}
-.parts div::before{counter-increment:p;content:counter(p);display:block;font:900 36px/1 'Heebo',sans-serif;color:var(--peach);margin-bottom:10px}
-.parts b{display:block;font:800 19px/1.3 'Heebo',sans-serif;color:var(--head);margin-bottom:6px}
+.parts div{position:relative;display:flex;align-items:center;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px 20px}
+.parts div::before{counter-increment:p;content:counter(p);display:block;font:900 30px/1 'Heebo',sans-serif;color:var(--peach);flex:none}
+.parts b{display:block;font:800 18px/1.3 'Heebo',sans-serif;color:var(--head)}
 .parts p{margin:0;color:var(--mut);font-size:16px}
 .facts{margin-top:18px;color:var(--mut);font-size:16px}
 .about{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,56px);align-items:center}
 .about img{width:100%;height:auto;border-radius:var(--r-lg);display:block}
 .about p{margin:0 0 14px;font-size:clamp(17px,1.7vw,19px)}
-.vids{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:start}
+.vids{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:start;max-width:640px}
 .vids figure{margin:0}
 .vids video{width:100%;display:block;border-radius:var(--r);background:#000;aspect-ratio:9/16;object-fit:cover}
 .vids figcaption{margin-top:8px;font-size:15px;color:var(--mut)}
@@ -103,7 +103,7 @@ blockquote cite span{display:block}
 .buybar{display:none}
 @media(max-width:860px){.buybar{display:flex;position:fixed;inset:auto 0 0 0;z-index:50;align-items:center;justify-content:space-between;gap:12px;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(26,8,33,.96);border-top:1px solid var(--line);backdrop-filter:blur(8px);transform:translateY(110%);transition:transform .25s}.buybar.on{transform:none}.buybar b{display:block;font:800 16px 'Heebo',sans-serif;color:var(--head)}.buybar small{color:var(--peach);font-size:13px}.buybar .btn{min-height:44px}footer{padding-bottom:96px}}
 :focus-visible{outline:3px solid var(--peach);outline-offset:3px}
-@media(max-width:860px){.hero .grid,.about{grid-template-columns:minmax(0,1fr)}.cover{order:-1}.cover img{width:min(240px,60vw)}.for,.quotes,.buy{grid-template-columns:minmax(0,1fr)}.parts{grid-template-columns:repeat(2,minmax(0,1fr))}.vids{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}}
+@media(max-width:860px){.hero .grid,.about{grid-template-columns:minmax(0,1fr)}.cover{order:-1}.cover img{width:min(240px,60vw)}.for,.quotes,.buy{grid-template-columns:minmax(0,1fr)}.parts{grid-template-columns:repeat(2,minmax(0,1fr))}.vids{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}}
 @media(max-width:520px){.parts{grid-template-columns:minmax(0,1fr)}.vids{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 </style>
 </head>
@@ -129,7 +129,7 @@ blockquote cite span{display:block}
   <section class="endorse">
     <p class="k">מה אומרים על הספר</p>
     <div class="quotes">
-      <blockquote>אומרים שגודל הציפייה כגודל האכזבה. אז אומרים. היו לי ציפיות גבוהות מספר הביכורים של יהודית, והספר עלה על הציפיות. בעזרת סיפורים, מחקרים, שאלות ותשובות, יהודית מעבירה אותנו מסע לחיים מאושרים יותר.<cite><img src="media/p-tal.jpg" alt="ד״ר טל בן שחר" width="64" height="64"><span>ד״ר טל בן שחר<small>מומחה עולמי לפסיכולוגיה חיובית, לימד את הקורס הפופולרי בהרווארד</small></span></cite></blockquote>
+      <blockquote>היו לי ציפיות גבוהות מספר הביכורים של יהודית, והספר עלה על הציפיות. בעזרת סיפורים, מחקרים, שאלות ותשובות, יהודית מעבירה אותנו מסע לחיים מאושרים יותר.<cite><img src="media/p-tal.jpg" alt="ד״ר טל בן שחר" width="64" height="64"><span>ד״ר טל בן שחר<small>מומחה עולמי לפסיכולוגיה חיובית, לימד את הקורס הפופולרי בהרווארד</small></span></cite></blockquote>
       <blockquote>אהבתי מאוד את החיבור בין הסיפורים לבין התאוריה, את ההפשטה והצניעות שבה הפסיכולוגיה החיובית מנוסחת. בספר הזה מצליחה יהודית כץ לתת כבוד גם לקושי וגם לסובייקטיביות, ועדיין לעורר מחשבה ושינוי תודעתי שמרגיש אפשרי ופרקטי.<cite><img src="media/p-einat.jpg" alt="עינת נתן" width="64" height="64"><span>עינת נתן<small>מדריכת הורים ואשת תקשורת</small></span></cite></blockquote>
     </div>
   </section>
@@ -160,12 +160,12 @@ blockquote cite span{display:block}
     <p class="k">מה יש בספר</p>
     <h2>מסע בשישה חלקים</h2>
     <div class="parts">
-      <div><b>אפשר לקחת את החיים בידיים</b><p>למתוח את שרירי ה״אפשר״: אפשר לשנות ולהשתנות, כל החיים.</p></div>
-      <div><b>לבחון את מה שחשוב באמת</b><p>להתבונן בחיים בעיניים חדשות, דרך שמונה זוויות של שגשוג: יחסים, רגשות, משמעות, הישגים, זרימה, זמן, חופש ובריאות.</p></div>
-      <div><b>להתחייב לשינוי המתאים</b><p>לטפל בספקות ובהתנגדות הטבעית לשינוי, ולהציב מטרות ברורות שבאות מבפנים.</p></div>
-      <div><b>לעשות מעשים, לראות תוצאות</b><p>לתרגם את המטרה לאורח חיים: הרגלים, צעדים קטנים, חוזקות.</p></div>
-      <div><b>להתגבר על הקשיים שבדרך</b><p>מחשבות מעכבות, התנהגויות שתוקעות, פחד, כישלון, ולהסתפק במספיק.</p></div>
-      <div><b>ללמוד מהדרך, לחגוג את החיים</b><p>ללמוד ממה שעבד, לסכם, לחגוג, ולהמשיך.</p></div>
+      <div><b>אפשר לקחת את החיים בידיים</b></div>
+      <div><b>לבחון את מה שחשוב באמת</b></div>
+      <div><b>להתחייב לשינוי המתאים</b></div>
+      <div><b>לעשות מעשים, לראות תוצאות</b></div>
+      <div><b>להתגבר על הקשיים שבדרך</b></div>
+      <div><b>ללמוד מהדרך, לחגוג את החיים</b></div>
     </div>
     <p class="facts">30 פרקים, תרגילים וסיכומי ביניים לאורך הדרך.</p>
   </section>
@@ -174,11 +174,6 @@ blockquote cite span{display:block}
     <p class="pull">״החיים באמת קצרים כשמבלים אותם <em>על ׳מצב טיסה׳</em>.״</p>
     <p class="pull-src">מתוך הספר <b>חושבים טוב</b> · להעז לחיות את החיים המתאימים לך</p>
   </section>
-
-  <div class="strip s2">
-    <figure><img src="media/book-crate.jpg" alt="ספרי חושבים טוב בארגז עץ" width="1100" height="618" loading="lazy"></figure>
-    <figure><img src="media/judith-reading-lake.jpg" alt="קוראים את חושבים טוב מול נוף הרים ואגם" width="825" height="1100" loading="lazy"></figure>
-  </div>
 
   <section>
     <div class="about">
@@ -202,9 +197,8 @@ blockquote cite span{display:block}
 
   <section>
     <p class="k">מאחורי הקלעים</p>
-    <h2>מהעותקים הראשונים ועד שבוע הספר</h2>
+    <h2>מחתימות ועד שבוע הספר</h2>
     <div class="vids">
-      <figure><video src="media/v-first-copies.mp4" poster="media/v-first-copies.jpg" muted loop playsinline autoplay preload="none"></video><figcaption>הארגזים הראשונים מגיעים</figcaption></figure>
       <figure><video src="media/v-signing.mp4" poster="media/v-signing.jpg" muted loop playsinline autoplay preload="none"></video><figcaption>חותמת על ספרים</figcaption></figure>
       <figure><video src="media/v-book-week.mp4" poster="media/v-book-week.jpg" muted loop playsinline autoplay preload="none"></video><figcaption>בשבוע הספר</figcaption></figure>
     </div>
@@ -218,11 +212,8 @@ blockquote cite span{display:block}
       <div class="rv"><div class="stars">★★★★★</div><p>גישה מעשית לשאלה הגדולה של חיינו. קנו, קראו וחזרו אל הספר בעת הצורך. יהיו בטוחים, הצורך יעלה, ייעלם ויחזור.</p><small>אופיר</small></div>
       <div class="rv"><div class="stars">★★★★★</div><p>בין ספרי העזרה העצמית הטובים ביותר. יהודית כ״ץ נותנת לנו כלים יישומיים והסברים מובנים כדי לעשות שינויים בחיינו.</p><small>Rut</small></div>
       <div class="rv"><div class="stars">★★★★★</div><p>ספר מעורר השראה, יישומי מאוד, כיפי וקליל לקריאה. לגמרי אחזור אליו עוד בעתיד.</p><small>שרון</small></div>
-      <div class="rv"><div class="stars">★★★★★</div><p>הוא כתוב בצורה מעוררת מחשבה והזדהות ומעודדת לפעולה לשינוי.</p><small>קוראת באתר ״עברית״</small></div>
       <div class="rv"><div class="stars">★★★★★</div><p>מדהים!! מעורר השראה. מלמד המון. ממש כיף לקרוא יותר מפעם אחת.</p><small>מיכל</small></div>
-      <div class="rv"><div class="stars">★★★★★</div><p>ספר מעולה, מלא ערך וכתוב בצורה קלילה ונעימה לקריאה.</p><small>עומר</small></div>
       <div class="rv"><div class="stars">★★★★★</div><p>משנה חיים.</p><small>שחר</small></div>
-      <div class="rv"><div class="stars">★★★★★</div><p>ספר מצוין. כיף לקרוא אותו, והרבה נקודות למחשבה ויישום.</p><small>אורי</small></div>
     </div>
   </section>
 
@@ -242,8 +233,12 @@ blockquote cite span{display:block}
     <div class="faq">
       <details><summary>איפה קונים את הספר?</summary><p>הספר המודפס נמכר <a href="https://www.keter-books.co.il/%D7%97%D7%95%D7%A9%D7%91%D7%99%D7%9D-%D7%98%D7%95%D7%91" target="_blank" rel="noopener">באתר הוצאת כתר</a> עם משלוח עד הבית, וגם בחנויות הספרים. הגרסה הדיגיטלית נמכרת באתר ״עברית״.</p></details>
       <details><summary>מה בעצם יש בספר?</summary><p>30 פרקים בשישה חלקים, עם סיפורים, מחקרים, שאלות להתבוננות ותרגילים מעשיים. המטרה היא לא רק להבין, אלא לצאת עם צעדים ברורים לשינוי.</p></details>
+      <details><summary>מה ההבדל בין הספר לפודקאסט ״חושבים טוב״?</summary><p>הפודקאסט הוא שיחות עם מומחים, כל פרק על נושא אחר. הספר הוא תהליך מסודר, צעד אחרי צעד ועם תרגילים, שעוברים בקצב שלכם מההתחלה ועד השינוי.</p></details>
+      <details><summary>במה הוא שונה מספרי עזרה עצמית אחרים?</summary><p>הוא מבוסס על מאות מחקרים, ולצד ההסבר יש בו תרגילים מעשיים, כך שלא נשארים רק עם השראה אלא עם צעדים.</p></details>
+      <details><summary>אפשר לקרוא לאט, או רק פרקים מסוימים?</summary><p>כן. אפשר לעבור את המסע מההתחלה, או לחזור לפרק שמתאים למה שעובר עליכם עכשיו. הרבה קוראים מספרים שהם חוזרים אליו שוב ושוב.</p></details>
       <details><summary>יש גרסה דיגיטלית או קולית?</summary><p>יש גרסה דיגיטלית באתר ״עברית״, לקריאה בטלפון, בטאבלט או במחשב. גרסה קולית אין כרגע.</p></details>
       <details><summary>אפשר לקנות ישירות מיהודית, עם הקדשה?</summary><p>כן, בהרצאות של יהודית אפשר לקנות את הספר עם הקדשה אישית.</p></details>
+      <details><summary>הספר מתאים כמתנה?</summary><p>מאוד. למי שעומד בצומת או מתחיל משהו חדש, תואר, עבודה או שנה חדשה, או סתם לחבר שרוצים לחזק. גם לחנוכה.</p></details>
       <details><summary>אפשר להזמין כמה עותקים, לארגון או כמתנה?</summary><p>כן. שולחים לנו הודעה בוואטסאפ או מייל ל־office@judithkatz.me, ונחזור אליכם עם הצעה. יש הנחה לרכישה מרוכזת, ואפשר לשלב עם הרצאה.</p></details>
       <details><summary>צריך רקע בפסיכולוגיה?</summary><p>לא. הספר כתוב בשפה פשוטה ומתאים לכל מי שרוצה לעשות שינוי בחיים.</p></details>
     </div>
