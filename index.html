@@ -106,6 +106,10 @@ blockquote cite span{display:block}
 .bigstat .in{display:flex;align-items:baseline;justify-content:center;flex-wrap:wrap;gap:4px 12px;padding-top:22px;padding-bottom:22px;text-align:center}
 .bigstat b{font:900 clamp(34px,4.4vw,48px)/1 'Heebo',sans-serif;color:var(--peach)}
 .bigstat span{font:700 clamp(17px,1.8vw,21px)/1.2 'Heebo',sans-serif;color:var(--ink)}
+.letters{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:14px;margin:18px 0 34px}
+.letters blockquote{margin:0;padding:22px 24px;border-radius:var(--r);background:var(--card);border:1px solid var(--line);border-top:3px solid var(--peach)}
+.letters p{margin:0 0 12px;font-size:18px;line-height:1.65}
+.letters cite{font-style:normal;font-size:15px;color:var(--mut)}
 :focus-visible{outline:3px solid var(--peach);outline-offset:3px}
 @media(max-width:860px){.hero .grid,.about{grid-template-columns:minmax(0,1fr)}.cover{order:-1}.cover img{width:min(240px,60vw)}.for,.quotes,.buy{grid-template-columns:minmax(0,1fr)}.parts{grid-template-columns:repeat(2,minmax(0,1fr))}.vids{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}}
 @media(max-width:520px){.parts{grid-template-columns:minmax(0,1fr)}.vids{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
@@ -210,6 +214,12 @@ blockquote cite span{display:block}
 
   <section>
     <p class="k">מה כתבו הקוראים</p>
+    <div class="letters">
+      <blockquote><p>יש לי מנהג קבוע לשים סימניות דביקות בכל ספר עיוני שאני קוראת. בספר שלך לא שמתי אפילו סימניה אחת, כי אם הייתי מתחילה, הייתי צריכה לשים סימניה בכל עמוד.</p><cite>קוראת, בהודעה ליהודית</cite></blockquote>
+      <blockquote><p>הדברים מהספר מהדהדים בכל החלטה, גורמים לי לחשוב על ההתנהגות והבחירות שלי, ובקיצור לשים ברקס על הרגלים. זה בא לי בול בחיים.</p><cite>נוי שבת, מנכ״לית צומת</cite></blockquote>
+      <blockquote><p>התחברתי לפרקטיות ולגובה העיניים. אהבתי במיוחד את החלקים על פחדים, ניהול זמן וההתקדמות בצעדים קטנים. ויש עוד המון שאהבתי, זה רק על קצה המזלג.</p><cite>קורא, בהודעה ליהודית</cite></blockquote>
+      <blockquote><p>הזמנתי אותו במשלוח מיוחד לניו יורק. כל דף בספר מעורר השראה.</p><cite>שלמה, ניו יורק</cite></blockquote>
+    </div>
     <div class="score"><b>4.7</b><span>מתוך 5, בדירוג הקוראים באתר ״עברית״</span></div>
     <div class="reviews">
       <div class="rv"><div class="stars">★★★★★</div><p>ספר מצוין, סוחף, מלמד, מעניק כלים לחיים וכתוב בצורה הגיונית ומעשית. הספר הראשון שקניתי בדיגיטל ואחר כך קניתי מודפס.</p><small>יסמין</small></div>
